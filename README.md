@@ -67,4 +67,4 @@ LinkedIn:
 https://linkedin.com/in/pratiksha-pawar-a0180a31b
 
 Email:
-pratikshavpawar@gmail.com
+pratikshavpawar20705@gmail.com
